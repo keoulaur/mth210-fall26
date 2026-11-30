@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet xml:id="WP-14">
+    <title>Week 14 Weekly Practice</title>
+   <page>
+
+    <p>
+        Due the first class of the week of December 7.
+    </p>
+
+    <exercise workspace="1in">
+
+      <statement>
+        <p>
+            Suppose a group of 10 people are in a room, and some of them shake hands with some of the others 
+            (but not everyone shakes hands with everyone). If <m>A</m> is the set of 10 people, 
+            consider the relation <m>\sim</m> on 
+            <m>A</m> where  <m>\sim</m> if person a shook hands with person b. Given this information, is  <m>\sim</m> 
+            guaranteed to be reflexive? 
+            Symmetric? Transitive? Briefly justify each.
+
+        </p>
+      </statement>
+    </exercise>
+
+
+<exercise workspace="2in">
+  <title>Exercise 9.15(c)</title>
+  
+  
+  <statement>
+    <p>
+      The relation <m>\sim</m> on <m>\mathbb{Z}</m> defined by 
+      <m>a\sim b</m> when <m>a^2+b^2</m> is even, is an equivalence relation. 
+      Prove that it is, and find the equivalence classes. 
+
+    </p>
+  </statement>
+ 
+ 
+  
+</exercise>
+  </page>
+  <page>
+  
+<exercise workspace = "2in">
+  <title>Exercise 9.17 </title>
+  
+  
+<statement>
+  <p>
+   Prove the relation <m>\sim</m> on <m>\mathbb{R}</m> defined by <m>(a,b)\sim(c,d)</m> when <m>|a|+|b| = |c|+|d|</m> 
+   is an equivalence relation. 
+  </p>
+</statement>
+</exercise>
+
+
+</page>
+
+  </worksheet>
