@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+
+
+
+<handout>
+    <title>Learning Target 17 Practice</title>
+
+    <p >
+        <em>
+Correctly use function terminology such as domain, codomain, range, image, and preimage.
+
+        </em>
+    </p>
+
+   <paragraphs>
+           <title>Need to know</title>
+   
+           <p>
+               <ul>
+                   <li>
+                       <p>
+                           Know the meaning of domain, codomain, range, image, and preimage.
+                       </p>
+                   </li>
+   
+                   <li>
+                       <p>
+                          Be able to find domains, codomains, ranges, images, and preimages in arrow diagrams.
+                       </p>
+                   </li>
+   
+                   <li>
+                       <p>
+                           Be able to find domains, codomains, ranges, images, and preimages given function formulas.
+                       </p>
+                   </li>
+
+                   <li>
+                    <p>
+                        The difference between <em>a</em> preimage and the <em>the</em> set of all pre-images.
+                    </p>
+                   </li>
+               </ul>
+           </p>
+        </paragraphs>
+   
+       <paragraphs>
+           <title>Practice Questions</title>
+   
+          <exercise>
+            <introduction>
+                <p>
+                    Practice Resources
+                </p></introduction>
+            
+            
+            <task>
+                <statement>
+                    <p>
+                        Weekly Practice 13 # 2
+                    </p>
+                </statement>
+            </task>
+            <task>
+                <statement>
+                    <p>
+                         Worksheet page 103-104
+                    </p>
+                </statement>
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        Textbook pages 332-335
+                    </p>
+                </statement>
+            </task>
+
+        </exercise>
+
+        <exercise>
+            <introduction>
+                <p>
+                      Let <m>f:\mathbb{R}\to\mathbb{R}</m> be defined by <m>f(x)=x^2-2x</m>
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>State the domain, codomain, and range of <m>f</m>. (Clearly state which one is which.)
+                        
+                    </p>
+                </statement>
+                <solution>
+                   <p>
+                    
+                   </p>
+                </solution>
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        Find the images of <m>3</m> under <m>f</m>.
+                    </p>
+                </statement>
+                <solution>
+                    <p>
+                      
+                                   </p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>
+                     Find the preimage(s) of <m>0</m> under <m>f</m>.
+                    </p>
+                </statement>
+                <solution>
+                    <p>
+                      
+                    </p>
+                </solution>
+            </task>
+
+            
+
+
+   
+                  
+                         
+
+             </exercise>
+
+             <exercise>
+                <introduction>
+                    <p>
+                        Consider the following arrow diagram.
+                    </p>
+                    <figure>
+  <caption>A function F</caption>
+  <image source="images/ArrowdiagramF.png" width="40%">
+    <shortdescription>An arrow diagram</shortdescription>
+  </image>
+</figure>
+
+                </introduction>
+               <task>
+                <statement>
+                    <p>State the domain, codomain, and range of <m>F</m>. (Clearly state which one is which.)
+                        
+                    </p>
+                </statement>
+                <solution>
+                   <p>
+                    
+                   </p>
+                </solution>
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        Find the images of <m>2</m> under <m>F</m>.
+                    </p>
+                </statement>
+                <solution>
+                    <p>
+                      
+                                   </p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>
+                     Find the preimage(s) of <m>b</m> under <m>F</m>.
+                    </p>
+                </statement>
+                <solution>
+                    <p>
+                      
+                    </p>
+                </solution>
+            </task>
+
+            <task>
+                <statement>
+                    <p>
+                        If the codomain <m>B</m> also had an element <m>c</m> but nothing else changed,
+                        what could you say about the preimage(s) of <m>c</m> under <m>F</m>?
+                    </p>
+                </statement>
+                <solution>
+                    <p>
+                        
+                    </p>
+                </solution>
+            </task>
+            
+
+
+   
+                  
+                         
+             </exercise>
+
+            
+       </paragraphs>
+
+        </handout>

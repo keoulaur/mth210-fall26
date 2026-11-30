@@ -47,6 +47,8 @@
                 <xi:include href="./LearningTargets/LearningTarget14.ptx"/>
                 <xi:include href="./LearningTargets/LearningTarget15.ptx"/>
                 <xi:include href="./LearningTargets/LearningTarget16.ptx"/>
+                <xi:include href="./LearningTargets/LearningTarget17.ptx"/>
+                <xi:include href="./LearningTargets/LearningTarget18.ptx"/>
             </chapter>
 
             <chapter xml:id="weekly-practice">
