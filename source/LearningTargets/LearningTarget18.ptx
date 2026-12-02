@@ -8,7 +8,8 @@
     <title>Learning Target 18 Practice</title>
 
     <p >
-        <em>Given a statement to be proven using a proof by contradiction, identify the assumptions to be made and the statements to be proven.
+        <em>State the definition of injection, surjection, and bijection, create examples of each, 
+            and identify if a given function is an injection, surjection, or bijection.
 
         </em>
     </p>
@@ -20,21 +21,17 @@
                <ul>
                    <li>
                        <p>
-                           How to negate conditional statements (e.g.
-                           <q>if...then...</q> statements).
-                       </p>
+The precise definitions of injection, surjection and bijection.	                       </p>
                    </li>
    
                    <li>
                        <p>
-                           What to assume at the start of a proof by contradiction.
-                       </p>
+How to make an example of an arrow diagram of examples and non-examples of injections, surjections, and bijections.                       </p>
                    </li>
    
                    <li>
                        <p>
-                           What a contradiction is at the end of a proof by contradiction, and examples of some common contradictions.
-                       </p>
+                           How to identify if examples given as arrow diagrams or function formulas are injections, surjections, or bijections. </p>
                    </li>
                </ul>
            </p>
@@ -54,45 +51,39 @@
             <task>
                 <statement>
                     <p>
-                         Worksheet page 92
+                        Textbook pages 335-342.
                     </p>
                 </statement>
             </task>
                 <task>
                     <statement>
                         <p>
-                            The Learning Target 14 review (you need to know how to negate statements!)
+                            State the definition of injection, surjection, and bijection.
                         </p>
                     </statement>
                 </task>
 
-        </exercise>
 
-        <exercise>
-            <introduction>
-                <p>
-                      For each of the following statements, state what you would assume in a proof by contradiction.
-                </p>
-            </introduction>
             <task>
                 <statement>
-                    <p>For all <m>n\in\mathbb{Z}</m>, if <m>n</m> is odd, then <m>n</m> cannot be
-                                        expressed as the sum of <m>3</m> even integers.
-                        
+                    <p>
+                        Determine if <m>g: \mathbb{N}\to \mathbb{R}</m> where <m>g(x) = x^{2}-2</m> is
+                                                an injection, surjection, or bijection.
+                                                Justify your answers.
                     </p>
                 </statement>
                 <solution>
                    <p>
-                    Assume there exists <m>n\in\mathbb{Z}</m> such that <m>n</m> is odd and <m>n</m> can 
-                    be expressed as the sum of <m>3</m> integers.
+                 
                    </p>
                 </solution>
             </task>
             <task>
                 <statement>
                     <p>
-                         For all <m>a,b\in \mathbb{R}</m>, if <m>a\neq 0</m> and <m>b\neq 0</m> then
-                                                  <m>(a+b)^{2}\neq a^{2} + b^{2}</m>.
+                        Determine if <m>f:\mathbb{Q}\to\mathbb{Q}</m> where <m>f(x) = 3x-5</m> is an
+                                                injection, surjection, or bijection.
+                                                Justify your answers.
                     </p>
                 </statement>
                 <solution>

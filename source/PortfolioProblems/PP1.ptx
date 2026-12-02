@@ -172,6 +172,21 @@
                     touchdown).
                     What are the possible scores for one team? </p>
             </li>
+
+
+            <li>
+                <title>Option 9: Is the Sum of the Parts is Greater than the Whole?</title>
+                
+                
+                <p>
+                    A <em> proper divisor </em> of a natural number <m>n</m> is a divisor not equal to <m>n</m>. Are there
+                    numbers for which the sum of the proper divisors is greater than the number itself? If so, can you
+                    fiind infinitely many such numbers? If not, can you prove that there are none? Do you see any patterns
+                    in the numbers for which the sum of the proper divisors is greater than the number itself? Conjecture and
+                    prove!
+                    
+                </p>
+            </li>
         </dl>
     </p>
 </handout>
