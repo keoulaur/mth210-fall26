@@ -694,6 +694,60 @@ var ptx_lunr_docs = [
   "body": "  Name at least 4 examples of contradictions.    Lots of answers here, e.g., , is odd, and , is prime, etc.   "
 },
 {
+  "id": "targets-19",
+  "level": "1",
+  "url": "targets-19.html",
+  "type": "Handout",
+  "number": "2.18",
+  "title": "Learning Target 17 Practice",
+  "body": " Learning Target 17 Practice   Correctly use function terminology such as domain, codomain, range, image, and preimage.    Need to know     Know the meaning of domain, codomain, range, image, and preimage.    Be able to find domains, codomains, ranges, images, and preimages in arrow diagrams.    Be able to find domains, codomains, ranges, images, and preimages given function formulas.    The difference between a preimage and the the set of all pre-images.       Practice Questions    Practice Resources    Weekly Practice 13 # 2      Worksheet page 103-104      Textbook pages 332-335       Let be defined by      State the domain, codomain, and range of . (Clearly state which one is which.)          Find the images of under .          Find the preimage(s) of under .           Consider the following arrow diagram.   A function F   An arrow diagram       State the domain, codomain, and range of . (Clearly state which one is which.)          Find the images of under .          Find the preimage(s) of under .          If the codomain also had an element but nothing else changed, what could you say about the preimage(s) of under ?          "
+},
+{
+  "id": "targets-19-4-2",
+  "level": "2",
+  "url": "targets-19.html#targets-19-4-2",
+  "type": "Checkpoint",
+  "number": "2.42",
+  "title": "",
+  "body": "  Practice Resources    Weekly Practice 13 # 2      Worksheet page 103-104      Textbook pages 332-335    "
+},
+{
+  "id": "targets-19-4-3",
+  "level": "2",
+  "url": "targets-19.html#targets-19-4-3",
+  "type": "Checkpoint",
+  "number": "2.43",
+  "title": "",
+  "body": "  Let be defined by      State the domain, codomain, and range of . (Clearly state which one is which.)          Find the images of under .          Find the preimage(s) of under .        "
+},
+{
+  "id": "targets-19-4-4",
+  "level": "2",
+  "url": "targets-19.html#targets-19-4-4",
+  "type": "Checkpoint",
+  "number": "2.44",
+  "title": "",
+  "body": "  Consider the following arrow diagram.   A function F   An arrow diagram       State the domain, codomain, and range of . (Clearly state which one is which.)          Find the images of under .          Find the preimage(s) of under .          If the codomain also had an element but nothing else changed, what could you say about the preimage(s) of under ?        "
+},
+{
+  "id": "targets-20",
+  "level": "1",
+  "url": "targets-20.html",
+  "type": "Handout",
+  "number": "2.19",
+  "title": "Learning Target 18 Practice",
+  "body": " Learning Target 18 Practice   State the definition of injection, surjection, and bijection, create examples of each, and identify if a given function is an injection, surjection, or bijection.    Need to know     The precise definitions of injection, surjection and bijection.    How to make an example of an arrow diagram of examples and non-examples of injections, surjections, and bijections.    How to identify if examples given as arrow diagrams or function formulas are injections, surjections, or bijections.       Practice Questions     Weekly Practice 13 #'s 2,3,4      Textbook pages 335-342.      Worksheet pages 102-105      State the definition of injection, surjection, and bijection.      Determine if each of the arrow diagrams in Exercise 8.1 on page 362 of your textbook are functions. If they are, are they injections, surjections, or bijections? Explain.      Determine if where is an injection, surjection, or bijection. Justify your answers.          Determine if where is an injection, surjection, or bijection. Justify your answers.          "
+},
+{
+  "id": "targets-20-4-2",
+  "level": "2",
+  "url": "targets-20.html#targets-20-4-2",
+  "type": "Checkpoint",
+  "number": "2.46",
+  "title": "",
+  "body": "   Weekly Practice 13 #'s 2,3,4      Textbook pages 335-342.      Worksheet pages 102-105      State the definition of injection, surjection, and bijection.      Determine if each of the arrow diagrams in Exercise 8.1 on page 362 of your textbook are functions. If they are, are they injections, surjections, or bijections? Explain.      Determine if where is an injection, surjection, or bijection. Justify your answers.          Determine if where is an injection, surjection, or bijection. Justify your answers.        "
+},
+{
   "id": "notes-week-01",
   "level": "1",
   "url": "notes-week-01.html",
@@ -1339,7 +1393,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "3.12",
   "title": "Week 13 Weekly Practice",
-  "body": " Week 13 Weekly Practice   Due the second class of the week of November 30.    Give two reasons why where is not a function.      For each of the following, use the words “image” and “pre-image” in a sentence or two about the function. Then, determine the range of the function. Is the function a surjection? If not, how could you change the co-domain to make the function a surjection?     The function is defined as .      The function is defined by . This is the floor function, where you round down from the number. E.g., and .         Define by . Determine whether this is an injection, surjection, bijection, or none of these. Prove your answers.      Define where . Determine whether this is an injection, surjection, bijection, or none of these. Prove your answers.     "
+  "body": " Week 13 Weekly Practice   Due the second class of the week of November 30.    Give two reasons why where is not a function.    By the definition of function, every element in the domain needs to map to exactly one element of the codomain. This is not a function as some numbers, like map to both positive 2 and negative 2 (splitting) and some of the elements in the domain don't map to any elemenet in the codomain, like , as .      For each of the following, use the words “image” and “pre-image” in a sentence or two about the function. Then, determine the range of the function. Is the function a surjection? If not, how could you change the co-domain to make the function a surjection?     The function is defined as .    The image of is . So a preimage of is .  This function is not a surjection as there exists such that for all , . In particular, suppose that . Then, solving or we obtain . But and so no element of maps to .  To make a surjection, we could change the codomain to be .      The function is defined by . This is the floor function, where you round down from the number. E.g., and .    The image of is . A preimage of is . The set of all preimages of is the set of all real numbers that round down to , in other words the interval . This is not a surjection as the only elements of that are in the range are integers. We could make a surjection by choosing the codomain to be .         Define by . Determine whether this is an injection, surjection, bijection, or none of these. Prove your answers.    The function defined by is a bijection. We will first show is an injection and then we will show is a surjection.  To show is an injection, suppose that and are real numbers such that . We will show . By definition of the function and algebra, We have shown that for all if then   To show is a surjection, let . We will find such that . Choose . Then and So for an arbitrary we have found such that       Define where . Determine whether this is an injection, surjection, bijection, or none of these. Prove your answers.    The function is an injection, but not a surjection.  To show the function is not a surjection, suppose . If then and so there is no element of the domain that has image . Thus, is not a surjection.  However, the function is an injection. Suppose such that . Then . Since , this implies      "
 },
 {
   "id": "WP-13-2-2",
@@ -1348,7 +1402,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "3.12.1",
   "title": "",
-  "body": "  Give two reasons why where is not a function.   "
+  "body": "  Give two reasons why where is not a function.    By the definition of function, every element in the domain needs to map to exactly one element of the codomain. This is not a function as some numbers, like map to both positive 2 and negative 2 (splitting) and some of the elements in the domain don't map to any elemenet in the codomain, like , as .   "
 },
 {
   "id": "WP-13-2-3",
@@ -1357,7 +1411,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "3.12.2",
   "title": "",
-  "body": "  For each of the following, use the words “image” and “pre-image” in a sentence or two about the function. Then, determine the range of the function. Is the function a surjection? If not, how could you change the co-domain to make the function a surjection?     The function is defined as .      The function is defined by . This is the floor function, where you round down from the number. E.g., and .    "
+  "body": "  For each of the following, use the words “image” and “pre-image” in a sentence or two about the function. Then, determine the range of the function. Is the function a surjection? If not, how could you change the co-domain to make the function a surjection?     The function is defined as .    The image of is . So a preimage of is .  This function is not a surjection as there exists such that for all , . In particular, suppose that . Then, solving or we obtain . But and so no element of maps to .  To make a surjection, we could change the codomain to be .      The function is defined by . This is the floor function, where you round down from the number. E.g., and .    The image of is . A preimage of is . The set of all preimages of is the set of all real numbers that round down to , in other words the interval . This is not a surjection as the only elements of that are in the range are integers. We could make a surjection by choosing the codomain to be .    "
 },
 {
   "id": "WP-13-3-1",
@@ -1366,7 +1420,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "3.12.3",
   "title": "",
-  "body": "  Define by . Determine whether this is an injection, surjection, bijection, or none of these. Prove your answers.   "
+  "body": "  Define by . Determine whether this is an injection, surjection, bijection, or none of these. Prove your answers.    The function defined by is a bijection. We will first show is an injection and then we will show is a surjection.  To show is an injection, suppose that and are real numbers such that . We will show . By definition of the function and algebra, We have shown that for all if then   To show is a surjection, let . We will find such that . Choose . Then and So for an arbitrary we have found such that    "
 },
 {
   "id": "WP-13-3-2",
@@ -1375,7 +1429,43 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "3.12.4",
   "title": "",
-  "body": "  Define where . Determine whether this is an injection, surjection, bijection, or none of these. Prove your answers.   "
+  "body": "  Define where . Determine whether this is an injection, surjection, bijection, or none of these. Prove your answers.    The function is an injection, but not a surjection.  To show the function is not a surjection, suppose . If then and so there is no element of the domain that has image . Thus, is not a surjection.  However, the function is an injection. Suppose such that . Then . Since , this implies    "
+},
+{
+  "id": "WP-14",
+  "level": "1",
+  "url": "WP-14.html",
+  "type": "Worksheet",
+  "number": "3.13",
+  "title": "Week 14 Weekly Practice",
+  "body": " Week 14 Weekly Practice   Due the first class of the week of December 7.    Suppose a group of 10 people are in a room, and some of them shake hands with some of the others (but not everyone shakes hands with everyone). If is the set of 10 people, consider the relation on where if person a shook hands with person b. Given this information, is guaranteed to be reflexive? Symmetric? Transitive? Briefly justify each.     Exercise 9.15(c)   The relation on defined by when is even, is an equivalence relation. Prove that it is, and find the equivalence classes.       Exercise 9.17   Prove the relation on defined by when is an equivalence relation.     "
+},
+{
+  "id": "WP-14-2-2",
+  "level": "2",
+  "url": "WP-14.html#WP-14-2-2",
+  "type": "Worksheet Exercise",
+  "number": "3.13.1",
+  "title": "",
+  "body": "  Suppose a group of 10 people are in a room, and some of them shake hands with some of the others (but not everyone shakes hands with everyone). If is the set of 10 people, consider the relation on where if person a shook hands with person b. Given this information, is guaranteed to be reflexive? Symmetric? Transitive? Briefly justify each.   "
+},
+{
+  "id": "WP-14-2-3",
+  "level": "2",
+  "url": "WP-14.html#WP-14-2-3",
+  "type": "Worksheet Exercise",
+  "number": "3.13.2",
+  "title": "Exercise 9.15(c).",
+  "body": " Exercise 9.15(c)   The relation on defined by when is even, is an equivalence relation. Prove that it is, and find the equivalence classes.   "
+},
+{
+  "id": "WP-14-3-1",
+  "level": "2",
+  "url": "WP-14.html#WP-14-3-1",
+  "type": "Worksheet Exercise",
+  "number": "3.13.3",
+  "title": "Exercise 9.17.",
+  "body": " Exercise 9.17   Prove the relation on defined by when is an equivalence relation.   "
 },
 {
   "id": "pp-instructions",
@@ -1582,7 +1672,7 @@ var ptx_lunr_docs = [
   "type": "Handout",
   "number": "4.3",
   "title": "Portfolio Problem 1 - Play Conjecture Prove",
-  "body": " Portfolio Problem 1 - Play Conjecture Prove     Option 1: Chessboard covering problems  Pick a conjecture from class about chess- boards, or another chessboard mystery you have been wondering about. Either way, make a conjecture and prove it!    Option 2: The game SET  Pick a conjecture about the game SET from class, or something you are curious about, and prove it!    Option 3: Eeeny Meeny Miny Moe  Remember the childhood game for deciding who is it - eeny meeny miny moe? How could you win this game? This could go in a number of different directions. Different number of people? Different rhyme? Do you want to be the last person pointed at or not? What if you do elimination and go until one only one person is left.    Option 4: The pancake problem  The chef in our place is sloppy and when he prepares a stack of pancakes they come out all different sizes. Therefore, when I deliver them to the customer, on the way to the table I rearrange them (so the smallest winds up on top and so on, down to the largest is on the bottom) by grabbing several from the top and flipping them over, repeating this (varying the number I flip) as many times as necessary. If there are n pancakes, what is the maximum number of flips (in terms of n) that I will ever have to use to rearrange them? Note: For this problem, you could do a proof for the maximum number of flips for 3 pancakes.    Option 5: Crop Circles  The aliens came last night to make crop circles and they blew around some seeds on your field. Any acre that has multiple seed types is ruined. You know the following facts. How many acres are unruined? You should state your answer as a theorem and prove it.   There are 68 total acres    60 acres have tomato, corn, or carrot seeds    37 acres have tomato seeds    36 acres have corn seeds    40 acres have carrot seeds    21 acres have tomato and carrot seeds    25 acres have carrot and corn seeds    24 acres have tomato and corn seeds    17 acres have tomato, corn, and carrot seeds       Option 6: -factors  For a natural number we'll call an integer an -factor if and there exists an integer such that and . Find 3 examples of -factors using 3 different values of . Make a conjecture about which natural numbers have -factors.    Option 7: Traversable Graphs  A graph is traversable if you can travel along each edge exactly once, and end where you started. Which of the following graphs are traversable? Give an example of an additional traversable graph, and an example of a graph that is not traversable. Make a conjecture about graphs that are or are not traversable. (It doesn't have to completely solve the problem, conjectures about special cases are good too!)   Graphs      Option 8: Super Bowl  In a simplified version of the super bowl, teams can score points (for a field goal) or points (for a touchdown). What are the possible scores for one team?     "
+  "body": " Portfolio Problem 1 - Play Conjecture Prove     Option 1: Chessboard covering problems  Pick a conjecture from class about chess- boards, or another chessboard mystery you have been wondering about. Either way, make a conjecture and prove it!    Option 2: The game SET  Pick a conjecture about the game SET from class, or something you are curious about, and prove it!    Option 3: Eeeny Meeny Miny Moe  Remember the childhood game for deciding who is it - eeny meeny miny moe? How could you win this game? This could go in a number of different directions. Different number of people? Different rhyme? Do you want to be the last person pointed at or not? What if you do elimination and go until one only one person is left.    Option 4: The pancake problem  The chef in our place is sloppy and when he prepares a stack of pancakes they come out all different sizes. Therefore, when I deliver them to the customer, on the way to the table I rearrange them (so the smallest winds up on top and so on, down to the largest is on the bottom) by grabbing several from the top and flipping them over, repeating this (varying the number I flip) as many times as necessary. If there are n pancakes, what is the maximum number of flips (in terms of n) that I will ever have to use to rearrange them? Note: For this problem, you could do a proof for the maximum number of flips for 3 pancakes.    Option 5: Crop Circles  The aliens came last night to make crop circles and they blew around some seeds on your field. Any acre that has multiple seed types is ruined. You know the following facts. How many acres are unruined? You should state your answer as a theorem and prove it.   There are 68 total acres    60 acres have tomato, corn, or carrot seeds    37 acres have tomato seeds    36 acres have corn seeds    40 acres have carrot seeds    21 acres have tomato and carrot seeds    25 acres have carrot and corn seeds    24 acres have tomato and corn seeds    17 acres have tomato, corn, and carrot seeds       Option 6: -factors  For a natural number we'll call an integer an -factor if and there exists an integer such that and . Find 3 examples of -factors using 3 different values of . Make a conjecture about which natural numbers have -factors.    Option 7: Traversable Graphs  A graph is traversable if you can travel along each edge exactly once, and end where you started. Which of the following graphs are traversable? Give an example of an additional traversable graph, and an example of a graph that is not traversable. Make a conjecture about graphs that are or are not traversable. (It doesn't have to completely solve the problem, conjectures about special cases are good too!)   Graphs      Option 8: Super Bowl  In a simplified version of the super bowl, teams can score points (for a field goal) or points (for a touchdown). What are the possible scores for one team?    Option 9: Is the Sum of the Parts is Greater than the Whole?  A proper divisor of a natural number is a divisor not equal to . Are there numbers for which the sum of the proper divisors is greater than the number itself? If so, can you fiind infinitely many such numbers? If not, can you prove that there are none? Do you see any patterns in the numbers for which the sum of the proper divisors is greater than the number itself? Conjecture and prove!     "
 },
 {
   "id": "pp-1-2",
