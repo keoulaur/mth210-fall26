@@ -44,7 +44,7 @@ How to make an example of an arrow diagram of examples and non-examples of injec
             <task>
                 <statement>
                     <p>
-                        Weekly Practice 11 (just what you assume and make note of the contradictions you arrive at)
+                        Weekly Practice 13 #'s 2,3,4
                     </p>
                 </statement>
             </task>
@@ -55,6 +55,14 @@ How to make an example of an arrow diagram of examples and non-examples of injec
                     </p>
                 </statement>
             </task>
+
+                <task>
+                    <statement>
+                        <p>
+                            Worksheet pages 102-105
+                        </p>
+                    </statement>
+                </task>
                 <task>
                     <statement>
                         <p>
@@ -63,6 +71,14 @@ How to make an example of an arrow diagram of examples and non-examples of injec
                     </statement>
                 </task>
 
+                <task>
+                    <statement>
+                        <p>
+                            Determine if each of the arrow diagrams in Exercise 8.1 on page 362 of your textbook are functions. 
+                            If they are, are they injections, surjections, or bijections? Explain.
+                        </p>
+                    </statement>
+                </task>
 
             <task>
                 <statement>
@@ -88,76 +104,12 @@ How to make an example of an arrow diagram of examples and non-examples of injec
                 </statement>
                 <solution>
                     <p>
-                        Assume there exist <m>a,b\in\mathbb{R}</m> such that <m>a\neq 0</m>, <m>b\neq 0</m>
-                        and <m>(a+b)^2 = a^2+b^2</m>.
+                       
                                    </p>
                 </solution>
             </task>
 
-            <task>
-                <statement>
-                    <p>
-                       For all <m>x,y\in\mathbb{R}</m>, if <m>x</m> and <m>y</m> are positive,
-                                               <m>x-4y&lt;y-3x</m> and <m>3x&gt;2y</m> then <m>12x^{2}+10y^{2}&lt;24xy</m>.
-                    </p>
-                </statement>
-                <solution>
-                    <p>
-                        Assume there exists <m>x,y\in\mathbb{R}</m> such that  <m>x</m> and <m>y</m> are positive,
-                                               <m>x-4y&lt;y-3x</m> and <m>3x&gt;2y</m> and <m>12x^{2}+10y^{2}\geq 24xy</m>.
-                    </p>
-                </solution>
-            </task>
-
-            
-
-
-            <task>
-                <statement>
-                    <p>
-                         For every real number <m>x</m>, there exists a
-                                       real number <m>y</m> such that <m>x + y = 0</m>. 
-                    </p>
-                </statement>
-                <solution>
-                    <p>
-                        Assume that there exists a real number <m>x</m> such that for all real numbers
-                        <m>y</m>, <m>x+y\neq 0</m>.
-                    </p>
-                </solution>
-            </task>
-      
-   
-                  
-                         
-
-             </exercise>
-
-             <exercise>
-                <statement>
-                    <p>
-                        What is the goal in a proof by contradiction?
-                    </p>
-                </statement>
-                <solution>
-                    <p>
-                        To reach a statement that is obviously false (in other words a contradiction).
-                    </p>
-                </solution>
-             </exercise>
-
-             <exercise>
-                <statement>
-                    <p>
-                        Name at least 4 examples of contradictions.
-                    </p>
-                </statement>
-                <solution>
-                    <p>
-                        Lots of answers here, e.g., <m>0=1</m>, <m>2</m> is odd, <m>n\in\mathbb{Z}</m> and <m>n^2 &lt; 0</m>,
-                        <m>4</m> is prime, etc.
-                    </p>
-                </solution>
+          
              </exercise>
        </paragraphs>
 
