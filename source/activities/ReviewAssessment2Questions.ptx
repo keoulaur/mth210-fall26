@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<handout>
+    <title>Review Assessment 2 Practice</title>
+
+    <introduction>
+        <p>
+            Review Assessment 2 will cover the following topics:
+            <ul>
+                <li>
+                    <p>
+                        Chapter 4: Induction
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Chapter 5: Logic
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Chapter 6: The Contrapositive
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Chapter 7: Contradiction
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Chapter 8: Functions
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Chapter 9: Relations
+                    </p>
+                </li>
+            </ul>
+        </p>
+
+        <p>
+            You can not forget what you learned in Chapters 2-3 about direct
+            proofs and sets but there
+            won't be entire questions about that material and there will be no Chapter 1 questions.
+        </p>
+    </introduction>
+
+    <exercise>
+        <title>Induction</title>
+
+        <task>
+            <statement>
+                <p>
+                    Prove: For every natural number <m>n</m>,
+                    <m>5^n\equiv 1 \pmod{4}</m>.
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    Prove: For all <m>n\in\mathbb{N}</m>,
+                    <md>
+                        \sum_{j=1}^n (2j-1)=n^2.
+                    </md>
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    Prove: Let <m>f_i</m> be the <m>i</m>-th Fibonacci number.
+                    For all <m>n\in\mathbb{N}</m>,
+                    <md>
+                        f_1^2+f_2^2+\cdots+f_n^2=f_nf_{n+1}
+                    </md>.
+                </p>
+            </statement>
+        </task>
+    </exercise>
+
+    <exercise>
+        <title>Logic - Contrapositive, Converse, and Negation</title>
+
+        <introduction>
+            <p>
+                For a statement with the structure
+                <m>(\forall x\in A)(P(x)\implies Q(x))</m>,
+            </p>
+        </introduction>
+
+        <task>
+            <statement>
+                <p>
+                    What is the negation?
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    What is the contrapositive?
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    What is the converse?
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    Which of the above statements will have the same truth value
+                    as the original statement?
+                    Which of the above statements will have the opposite truth
+                    value as the original statement?
+                </p>
+            </statement>
+        </task>
+    </exercise>
+
+    <exercise>
+        <title>Logic - Contrapositive, Converse, and Negation</title>
+
+        <statement>
+            <p>
+                Consider the statement
+                <q>For all integers <m>x</m> and <m>y</m> 
+               if <m>x</m> is even and <m>y</m> is odd, then <m>x+y</m> is odd. </q>
+                State teh negation, contrapositive, and converse of this
+                statement.
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise>
+        <title>Logic - Mathematizing Statements</title>
+
+        <introduction>
+            <p>
+                Rewrite the following statements as if-then statements and/or
+                find a hidden quantifier.
+                Then, negate the statement.
+            </p>
+        </introduction>
+
+        <task>
+            <statement>
+                <p>
+                    Any integer divisible by 9 is also divisible by 3.
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    All sharks have a boneless skeleton.
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    If <m>f</m> is an odd function, then <m>f(0)=0</m>.
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    The equation <m>x^3+x=0</m> has a solution.
+                </p>
+            </statement>
+        </task>
+    </exercise>
+
+    <exercise>
+        <title>Logic - Applying Conditional Statements</title>
+
+        <introduction>
+            <p>
+                Consider the conditional statement:
+                <q>If DocK remembered to check the weather, then the weather
+                        is sunny.</q>
+                Which of the following situations can you conclude something and
+                what can you conclude?
+            </p>
+        </introduction>
+
+        <task>
+            <statement>
+                <p>
+                    DocK remembered to check the weather.
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    The weather is sunny.
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    DocK did not remember to check the weather.
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    The weather is not sunny.
+                </p>
+            </statement>
+        </task>
+    </exercise>
+
+    <exercise>
+        <title>Logic - Biconditional Statements</title>
+        <statement>
+            <p>
+                What two statements would you need to prove if you wanted to prove <m>5n^2+3</m> is even
+                if and only if <m>n</m> is odd? What proof technique would you use to prove each of these statements?
+            </p>
+        </statement>
+        
+    </exercise>
+
+    <exercise>
+        <title>Proof by Contrapositive/Contradiction/Cases</title>
+        <introduction>
+            <p>
+                For each, decide if you would use proof by contrapositive, proof by cases,
+                 or proof by contradiction, and outline
+                a proof.
+            </p>
+        </introduction>
+        <task>
+            <statement>
+                <p>
+                    Prove that for all integers <m>n</m>, <m>3\nmid n^2</m> if and only if <m>3\nmid n</m>.
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    Prove that for all primes <m>p</m> and all <m>a\in\mathbb{N}</m> if <m>p\mid a</m>
+                    then <m>p\nmid a+1</m>.
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    What's the difference between how we use the word contradiction and how we use the 
+                    word negation in a proof by contradiction?
+                </p>
+            </statement>
+        </task>
+    </exercise>
+
+    <exercise>
+        <title>Counterexamples</title>
+        <introduction>
+            <p>
+                Each of the following statements is false. Find a counterexample to disprove each statement.
+            </p>
+        </introduction>
+        <task>
+            <statement>
+                <p>
+                    If <m>x,y\in\mathbb{R}</m> then <m>|x+y| = |x| + |y|</m>.
+                </p>
+            </statement>
+        </task>
+     
+        <task>
+            <statement>
+                <p>
+                    If <m>x\in \mathbb{R}</m> then <m>x^2-x\geq 0</m>.
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    If <m>A\subseteq B\cup C</m> then <m>A\subseteq B</m> or <m>A\subseteq C</m>.
+                </p>
+            </statement>
+        </task>
+    </exercise>
+
+    <exercise>
+        <title>Functions</title>
+        <introduction>
+            <p>
+                For each of the following, prove or disprove if the function is injective, surjective, or bijective.
+            </p>
+        </introduction>
+        <task>
+            <statement>
+                <p>
+                    <m>g:\mathbb{R}\backslash\{1\}\to\mathbb{R}\backslash\{1\}</m> defined by <m>g(x)=\frac{x}{x-1}</m>.
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    <m>g:\mathbb{Z}\to\mathbb{Z}</m> defined by <m>g(n)=2n-4</m>.
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    <m>h:\mathbb{R}\times\mathbb{R}\to\mathbb{R}</m> defined by <m>h(x,y)=2x+y</m>.
+                </p>
+            </statement>
+        </task>
+</exercise>
+
+    <exercise>
+        <title>EquivalenceRelations</title>
+        <introduction>
+            <p>
+                For each of the following, prove or disprove if the relation is reflexive, symmetric, antisymmetric, and/or transitive.
+            </p>
+        </introduction>
+        <task>
+            <statement>
+                <p>
+                    Let <m>A=\{1,2,3\}</m> and define a relation <m>R\subseteq A\times A</m> by
+                    <m>R=\{(1,1),(2,2),(3,3),(1,2),(2,1)\}</m>.
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    Let <m>U=\{1,2,3,4,5\}</m> and define <m>\sim</m> on <m>\mathcal{P}(U)</m> by
+                    <m>A\sim B</m> if and only if <m>A\cap U=B\cap U</m>. 
+                </p>
+            </statement>
+        </task>
+
+        <task>
+            <statement>
+                <p>
+                    Define <m>
+                        \sim
+                    </m> on <m>\mathbb{Z}</m> by
+                    <m>a\sim b</m> if and only if <m>a\equiv b \pmod{3}</m>..
+                </p>
+            </statement>
+        </task>
+
+    </exercise>
+      
+</handout>

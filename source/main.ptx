@@ -186,6 +186,7 @@
                 <title>Review Assessments</title>
 
                 <xi:include href="./activities/ReviewAssessment1Questions.ptx"/>
+                <xi:include href="./activities/ReviewAssessment2Questions.ptx"/>
             </chapter>
         </part>
     </book>
