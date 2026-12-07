@@ -4463,6 +4463,105 @@ var ptx_lunr_docs = [
   "number": "1",
   "title": "",
   "body": " Let and assume . By the division algorithm, this means that or , so we consider these two cases.   Case 1: Suppose that . By the definition of congruence, and by the definition of divides, there exists an integer such that . So . By substitution and algebra, Thus, . Since the integers are closed under addition and multiplication, and so by the definition of divides . By the definition of congruence, . Therefore the theorem is true when .   Case 2: Suppose that . By the definition of congruence, and by the definition of divides, there exists an integer such that . So . By substitution and algebra, Thus, . Since the integers are closed under addition and multiplication, and so by the definition of divides . By the definition of congruence, . Therefore the theorem is true when .  Since the theorem is true for both and , the theorem is true in all cases.  "
+},
+{
+  "id": "ch-review-assessments-3",
+  "level": "1",
+  "url": "ch-review-assessments-3.html",
+  "type": "Handout",
+  "number": "10.2",
+  "title": "Review Assessment 2 Practice",
+  "body": " Review Assessment 2 Practice   Review Assessment 2 will cover the following topics:   Chapter 4: Induction    Chapter 5: Logic    Chapter 6: The Contrapositive    Chapter 7: Contradiction    Chapter 8: Functions    Chapter 9: Relations     You can not forget what you learned in Chapters 2-3 about direct proofs and sets but there won't be entire questions about that material and there will be no Chapter 1 questions.    Induction    Prove: For every natural number , .      Prove: For all ,       Prove: Let be the -th Fibonacci number. For all , .      Logic - Contrapositive, Converse, and Negation   For a statement with the structure ,     What is the negation?      What is the contrapositive?      What is the converse?      Which of the above statements will have the same truth value as the original statement? Which of the above statements will have the opposite truth value as the original statement?      Logic - Contrapositive, Converse, and Negation   Consider the statement For all integers and if is even and is odd, then is odd. State teh negation, contrapositive, and converse of this statement.     Logic - Mathematizing Statements   Rewrite the following statements as if-then statements and\/or find a hidden quantifier. Then, negate the statement.     Any integer divisible by 9 is also divisible by 3.      All sharks have a boneless skeleton.      If is an odd function, then .      The equation has a solution.      Logic - Applying Conditional Statements   Consider the conditional statement: If DocK remembered to check the weather, then the weather is sunny. Which of the following situations can you conclude something and what can you conclude?     DocK remembered to check the weather.      The weather is sunny.      DocK did not remember to check the weather.      The weather is not sunny.      Logic - Biconditional Statements   What two statements would you need to prove if you wanted to prove is even if and only if is odd? What proof technique would you use to prove each of these statements?     Proof by Contrapositive\/Contradiction\/Cases   For each, decide if you would use proof by contrapositive, proof by cases, or proof by contradiction, and outline a proof.     Prove that for all integers , if and only if .      Prove that for all primes and all if then .      What's the difference between how we use the word contradiction and how we use the word negation in a proof by contradiction?      Counterexamples   Each of the following statements is false. Find a counterexample to disprove each statement.     If then .      If then .      If then or .      Functions   For each of the following, prove or disprove if the function is injective, surjective, or bijective.      defined by .       defined by .       defined by .      EquivalenceRelations   For each of the following, prove or disprove if the relation is reflexive, symmetric, antisymmetric, and\/or transitive.     Let and define a relation by .      Let and define on by if and only if .      Define on by if and only if ..     "
+},
+{
+  "id": "ch-review-assessments-3-3",
+  "level": "2",
+  "url": "ch-review-assessments-3.html#ch-review-assessments-3-3",
+  "type": "Checkpoint",
+  "number": "10.3",
+  "title": "Induction.",
+  "body": " Induction    Prove: For every natural number , .      Prove: For all ,       Prove: Let be the -th Fibonacci number. For all , .    "
+},
+{
+  "id": "ch-review-assessments-3-4",
+  "level": "2",
+  "url": "ch-review-assessments-3.html#ch-review-assessments-3-4",
+  "type": "Checkpoint",
+  "number": "10.4",
+  "title": "Logic - Contrapositive, Converse, and Negation.",
+  "body": " Logic - Contrapositive, Converse, and Negation   For a statement with the structure ,     What is the negation?      What is the contrapositive?      What is the converse?      Which of the above statements will have the same truth value as the original statement? Which of the above statements will have the opposite truth value as the original statement?    "
+},
+{
+  "id": "ch-review-assessments-3-5",
+  "level": "2",
+  "url": "ch-review-assessments-3.html#ch-review-assessments-3-5",
+  "type": "Checkpoint",
+  "number": "10.5",
+  "title": "Logic - Contrapositive, Converse, and Negation.",
+  "body": " Logic - Contrapositive, Converse, and Negation   Consider the statement For all integers and if is even and is odd, then is odd. State teh negation, contrapositive, and converse of this statement.   "
+},
+{
+  "id": "ch-review-assessments-3-6",
+  "level": "2",
+  "url": "ch-review-assessments-3.html#ch-review-assessments-3-6",
+  "type": "Checkpoint",
+  "number": "10.6",
+  "title": "Logic - Mathematizing Statements.",
+  "body": " Logic - Mathematizing Statements   Rewrite the following statements as if-then statements and\/or find a hidden quantifier. Then, negate the statement.     Any integer divisible by 9 is also divisible by 3.      All sharks have a boneless skeleton.      If is an odd function, then .      The equation has a solution.    "
+},
+{
+  "id": "ch-review-assessments-3-7",
+  "level": "2",
+  "url": "ch-review-assessments-3.html#ch-review-assessments-3-7",
+  "type": "Checkpoint",
+  "number": "10.7",
+  "title": "Logic - Applying Conditional Statements.",
+  "body": " Logic - Applying Conditional Statements   Consider the conditional statement: If DocK remembered to check the weather, then the weather is sunny. Which of the following situations can you conclude something and what can you conclude?     DocK remembered to check the weather.      The weather is sunny.      DocK did not remember to check the weather.      The weather is not sunny.    "
+},
+{
+  "id": "ch-review-assessments-3-8",
+  "level": "2",
+  "url": "ch-review-assessments-3.html#ch-review-assessments-3-8",
+  "type": "Checkpoint",
+  "number": "10.8",
+  "title": "Logic - Biconditional Statements.",
+  "body": " Logic - Biconditional Statements   What two statements would you need to prove if you wanted to prove is even if and only if is odd? What proof technique would you use to prove each of these statements?   "
+},
+{
+  "id": "ch-review-assessments-3-9",
+  "level": "2",
+  "url": "ch-review-assessments-3.html#ch-review-assessments-3-9",
+  "type": "Checkpoint",
+  "number": "10.9",
+  "title": "Proof by Contrapositive\/Contradiction\/Cases.",
+  "body": " Proof by Contrapositive\/Contradiction\/Cases   For each, decide if you would use proof by contrapositive, proof by cases, or proof by contradiction, and outline a proof.     Prove that for all integers , if and only if .      Prove that for all primes and all if then .      What's the difference between how we use the word contradiction and how we use the word negation in a proof by contradiction?    "
+},
+{
+  "id": "ch-review-assessments-3-10",
+  "level": "2",
+  "url": "ch-review-assessments-3.html#ch-review-assessments-3-10",
+  "type": "Checkpoint",
+  "number": "10.10",
+  "title": "Counterexamples.",
+  "body": " Counterexamples   Each of the following statements is false. Find a counterexample to disprove each statement.     If then .      If then .      If then or .    "
+},
+{
+  "id": "ch-review-assessments-3-11",
+  "level": "2",
+  "url": "ch-review-assessments-3.html#ch-review-assessments-3-11",
+  "type": "Checkpoint",
+  "number": "10.11",
+  "title": "Functions.",
+  "body": " Functions   For each of the following, prove or disprove if the function is injective, surjective, or bijective.      defined by .       defined by .       defined by .    "
+},
+{
+  "id": "ch-review-assessments-3-12",
+  "level": "2",
+  "url": "ch-review-assessments-3.html#ch-review-assessments-3-12",
+  "type": "Checkpoint",
+  "number": "10.12",
+  "title": "EquivalenceRelations.",
+  "body": " EquivalenceRelations   For each of the following, prove or disprove if the relation is reflexive, symmetric, antisymmetric, and\/or transitive.     Let and define a relation by .      Let and define on by if and only if .      Define on by if and only if ..    "
 }
 ]
 
